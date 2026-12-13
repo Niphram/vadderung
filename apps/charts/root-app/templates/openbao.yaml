@@ -2,14 +2,14 @@ apiVersion: argoproj.io/v1alpha1
 kind: Application
 metadata:
   name: openbao
-  namespace: openbao
+  namespace: argocd
   finalizers:
     - resources-finalizer.argocd.argoproj.io
 
 spec:
   project: default
   destination:
-    namespace: argocd
+    namespace: openbao
     server: {{ .Values.spec.destination.server }}
 
   # ArgoCD sync options
