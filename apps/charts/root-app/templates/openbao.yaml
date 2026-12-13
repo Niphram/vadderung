@@ -27,12 +27,6 @@ spec:
     targetRevision: 0.30.8
     helm:
       valuesObject:
-        server:
-          ha:
-            enabled: true
-            replicas: 3
-        raft:
-          enabled: true
         dataStorage:
           storageClass: longhorn-2
         
